@@ -1,21 +1,125 @@
-# 💫 About Me:
-Hi, I'm Mudassar I write sloppy, barely working code. Still learning, still breaking stuff. My life runs like my code, full of bugs, but it compiles, idk how
+<div align="center">
 
+# 👋 Hi, I'm Mudassar Majeed
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mudasarmajeed5) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mudasarmajeed55) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/chainhungry342) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/mudasarmajeed55) 
+### Full-Stack AI Engineer | Agentic AI Systems & Automation
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=mudasarmajeed5&theme=midnight-purple&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=mudasarmajeed5&theme=midnight-purple&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mudasarmajeed5&theme=midnight-purple&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=I+build+AI+products+that+ship+to+production;LLM+workflows+with+deterministic+validation;Node.js+%2F+Bun+%C2%B7+Next.js+%C2%B7+TypeScript;Led+teams+of+up+to+8+engineers" alt="Typing SVG" /></a>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=mudasarmajeed5&limit=5&theme=midnight-purple&combine_all_yearly_contributions=true)
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-imudassar.me-0ea5e9?style=for-the-badge)](https://imudassar.me/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mudasarmajeed5/)
+[![Email](https://img.shields.io/badge/Email-Let's_Talk-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:mudasarmajeed5@proton.me)
+![Profile Views](https://komarev.com/ghpvc/?username=mudasarmajeed5&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS)
+
+📍 **Rawalpindi, Pakistan** &nbsp;·&nbsp; 🎓 **B.S. Software Engineering — Air University** &nbsp;·&nbsp; 💼 **2+ years shipping production AI & web products**
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=mudasarmajeed5&icon=0&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## ⚡ What I Do
+
+```yaml
+role: Full-Stack AI Engineer
+focus:
+  - Agentic AI systems & internal automation platforms
+  - LLM workflows with deterministic validation (schemas, caching, rate limits, PII redaction)
+  - Scalable backends & production web applications
+leadership: Led teams of up to 8 engineers — planning, code reviews, Git workflows, architecture
+highlight: AI healthcare agents at Carbonrepro (Houston, US) · Best Intern among 12 developers
+```
+
+## 🚀 Featured Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔌 [GCR Pro](https://github.com/mudasarmajeed5/gcr-pro)
+Enhances Google Classroom with global search, an **AI assignment solver and quiz generator** — integrating **21 Google APIs** with parallel requests, caching, and a modular backend. ⭐ 4
+
+`TypeScript` `Next.js` `Google APIs` `AI`
+
+</td>
+<td width="50%" valign="top">
+
+### 🐧 [family_usage — Custom Linux System Call](https://github.com/mudasarmajeed5/fedora45-custom-system-call)
+Added a **new system call (473) to the Linux kernel** on Fedora 45 that walks a process tree and returns descendant process/thread counts and RSS, with a GTK4 desktop app.
+
+`C` `Linux Kernel` `Fedora 45` `GTK4`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📚 [AI Study Assistant](https://github.com/mudasarmajeed5/ai-study-assistant)
+AI-powered study assistant built with Gemini and Hugging Face models in a Streamlit app.
+
+`Python` `Streamlit` `Gemini` `Hugging Face`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎨 [Canva Automation](https://github.com/mudasarmajeed5/canva-automation)
+Python automation tooling for Canva design workflows — part of my internal automation toolkit.
+
+`Python` `Automation`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🖥️ [Portfolio — OS-Style](https://github.com/mudasarmajeed5/portfolio)
+An operating-system-style interactive portfolio experience, live at [imudassar.me](https://imudassar.me/).
+
+`TypeScript` `Next.js` `React`
+
+</td>
+<td width="50%" valign="top">
+
+### 📄 [AU Template Generator](https://github.com/mudasarmajeed5/au-template-generator)
+Cover/title page generator for assignments, projects, and lab reports — used by Air University students.
+
+`TypeScript` `React`
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Tech Arsenal
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,nodejs,bun,express,nextjs,react,tailwind,py,flask,postgres,mongodb,prisma,supabase,docker,linux,aws,nginx,git,vitest&perline=10" alt="Tech stack" />
+
+<br/><br/>
+
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-000000?style=for-the-badge&logo=openrouter&logoColor=white)
+![Drizzle](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
+![WhatsApp](https://img.shields.io/badge/WhatsApp_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
+
+</div>
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=mudasarmajeed5&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Open to building AI products, automation platforms, and scalable backends.
+
+**[🌐 Portfolio](https://imudassar.me/)** &nbsp;·&nbsp; **[💼 LinkedIn](https://www.linkedin.com/in/mudasarmajeed5/)** &nbsp;·&nbsp; **[✉️ mudasarmajeed5@proton.me](mailto:mudasarmajeed5@proton.me)**
+
+</div>
